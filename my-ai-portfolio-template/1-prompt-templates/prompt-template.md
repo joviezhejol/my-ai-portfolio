@@ -25,8 +25,8 @@ FORMAT / AUDIENCE / TONE: class and student
 | Gemini | after | 5 | 4 | 5 | 5 |
 | Claude | before | 5 | 4 | 3 | 5 |
 | Claude | after | 5 | 4 | 5 | 5 |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Copilot | before | 5 | 4 | 5 | 3 |
+| Copilot | after | 4 | 5 | 5 | 5 |
 
 ## Failure observed
 
