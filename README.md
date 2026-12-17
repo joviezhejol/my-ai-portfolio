@@ -7,7 +7,7 @@
 ## Profile
 
 - **Name:** Jovie Zhejol J R
-- **Course:** B.E. Computer Science and Engineering
+- **Course:** Generative AI
 - **Institution:** Sathyabama Institute of Science and Technology, Chennai
 - **Focus:** Generative AI, Python Development, Prompt Engineering, AI-Assisted Coding, and Data Analytics
 
